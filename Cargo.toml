@@ -1,0 +1,11 @@
+[package]
+name = "street_fighter_rust"
+version = "0.1.0"
+edition = "2021"
+description = "Native Rust arcade edition of Street Fighter with USB/Bluetooth Xbox & PS5 DualSense controller support — zero external ROM files at runtime"
+
+[dependencies]
+macroquad = "0.4.16"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc = { version = "0.2", package = "objc-rs" }
